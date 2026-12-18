@@ -1,0 +1,21 @@
+{
+ "domain": "qbitsemi.com",
+ "pattern": "{first}.{last}",
+ "emails": [
+  {
+   "email": "media@qbitsemi.com",
+   "source_url": "https://coindest.com/prnewswire/66545",
+   "hunter_confidence": 94,
+   "hunter_type": "generic"
+  },
+  {
+   "email": "info@qbitsemi.com",
+   "source_url": "https://qbitsemi.com/zh-tw/products/detail/21",
+   "hunter_confidence": 81,
+   "hunter_type": "generic"
+  }
+ ],
+ "returned": 10,
+ "dropped": 8,
+ "searched_at": "2026-12-18T22:04:38.522565+00:00"
+}

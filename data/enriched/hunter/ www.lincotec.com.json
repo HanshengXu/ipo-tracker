@@ -1,0 +1,8 @@
+{
+ "domain": " www.lincotec.com",
+ "pattern": "{first}.{last}",
+ "emails": [],
+ "returned": 5,
+ "dropped": 5,
+ "searched_at": "2026-12-18T22:04:39.242029+00:00"
+}

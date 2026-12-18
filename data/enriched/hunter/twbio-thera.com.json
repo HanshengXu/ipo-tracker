@@ -1,0 +1,15 @@
+{
+ "domain": "twbio-thera.com",
+ "pattern": "{first}.{last}",
+ "emails": [
+  {
+   "email": "info@twbio-thera.com",
+   "source_url": "https://unlistedstock.com.tw/company/info/%E5%8F%B0%E5%AF%B6%E7%94%9F%E9%86%AB",
+   "hunter_confidence": 95,
+   "hunter_type": "generic"
+  }
+ ],
+ "returned": 3,
+ "dropped": 2,
+ "searched_at": "2026-12-18T22:04:33.960766+00:00"
+}
