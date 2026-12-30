@@ -1,0 +1,21 @@
+{
+ "domain": "best-oeic.com",
+ "pattern": null,
+ "emails": [
+  {
+   "email": "sales@best-oeic.com",
+   "source_url": "https://best-oeic.com/en",
+   "hunter_confidence": 81,
+   "hunter_type": "generic"
+  },
+  {
+   "email": "ir@best-oeic.com",
+   "source_url": "https://best-oeic.com/zh/stakeholders_zh",
+   "hunter_confidence": 74,
+   "hunter_type": "personal"
+  }
+ ],
+ "returned": 2,
+ "dropped": 0,
+ "searched_at": "2026-12-30T06:24:13.576981+00:00"
+}
