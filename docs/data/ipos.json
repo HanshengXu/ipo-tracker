@@ -1,27 +1,27 @@
 {
  "schema_version": "6",
- "generated_at": "2026-12-31T19:49:33.443632+00:00",
+ "generated_at": "2027-01-01T06:52:42.762852+00:00",
  "sources": [
   {
    "name": "Thailand (SET, mai)",
    "tier": "automated",
    "rows": 11,
    "status": "fresh",
-   "as_of": "2026-12-31T19:49:33.443632+00:00"
+   "as_of": "2027-01-01T06:52:42.762852+00:00"
   },
   {
    "name": "Singapore (SGX Catalist)",
    "tier": "automated",
    "rows": 11,
    "status": "fresh",
-   "as_of": "2026-12-31T19:49:33.443632+00:00"
+   "as_of": "2027-01-01T06:52:42.762852+00:00"
   },
   {
    "name": "Malaysia (Bursa)",
    "tier": "semi-automated",
    "rows": 70,
    "status": "fresh",
-   "as_of": "2026-12-31T19:49:33.443632+00:00"
+   "as_of": "2027-01-01T06:52:42.762852+00:00"
   },
   {
    "name": "London (LSE AIM)",
@@ -35,11 +35,11 @@
    "tier": "automated",
    "rows": 38,
    "status": "fresh",
-   "as_of": "2026-12-31T19:49:33.443632+00:00"
+   "as_of": "2027-01-01T06:52:42.762852+00:00"
   }
  ],
  "steps": {
-  "filings": "Thai SEC: 0 parsed, 0 failed",
+  "filings": "Thai SEC: 9 parsed, 0 failed",
   "enrich": {
    "fields_filled": 51,
    "cache_entries": 39,
@@ -109,7 +109,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/mai",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -177,7 +177,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/mai",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -237,7 +237,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/mai",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -306,7 +306,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/mai",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -374,7 +374,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/mai",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -434,7 +434,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/mai",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -502,7 +502,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/set",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -570,7 +570,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/set",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -638,7 +638,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/set",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -706,7 +706,7 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/set",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
    "field_sources": {
     "sector": {
@@ -749,7 +749,7 @@
    "fx_source": null,
    "company_url": "http://www.rbt.co.th",
    "filing_url": "https://market.sec.or.th/public/ipos/IPOSEQ01.aspx?TransID=824701",
-   "ceo_name": null,
+   "ceo_name": "ธีรธัช พูลเกษม",
    "ceo_email": null,
    "ceo_email_tier": "UNAVAILABLE",
    "ceo_email_evidence": null,
@@ -759,12 +759,12 @@
    "cfo_email_tier": "UNAVAILABLE",
    "cfo_email_evidence": null,
    "cfo_email_check": null,
-   "company_email": "info@rbt.co.th",
-   "company_email_evidence": "https://khaosanroad.org/listing/my-darling-khaosan",
-   "company_email_method": "hunter",
-   "ir_contact_name": null,
+   "company_email": "ir@rbt.co.th",
+   "company_email_evidence": "https://market.sec.or.th/public/ipos/IPOSGetFile.aspx?TransID=824702&TransFileSeq=15",
+   "company_email_method": "filing",
+   "ir_contact_name": "ธีรดา พูลเกษม",
    "ir_contact_email": null,
-   "ir_contact_evidence": null,
+   "ir_contact_evidence": "https://market.sec.or.th/public/ipos/IPOSGetFile.aspx?TransID=824702&TransFileSeq=15",
    "financial_advisors": [
     "Phillip Securities (Thailand) Public Company Limited"
    ],
@@ -774,9 +774,20 @@
    "source_url": "https://www.set.or.th/en/listing/ipo/upcoming-ipo/set",
    "source_type": "EXCHANGE_API",
    "source_as_of": "2026-12-30T00:00:00+07:00",
-   "fetched_at": "2026-12-31T19:49:33.447251+00:00",
+   "fetched_at": "2027-01-01T06:52:42.766010+00:00",
    "data_warnings": [],
-   "field_sources": {},
+   "field_sources": {
+    "ceo_name": {
+     "method": "exchange-filing",
+     "source_url": "https://market.sec.or.th/public/ipos/IPOSGetFile.aspx?TransID=824702&TransFileSeq=15",
+     "quote": "ธีรธัช พูลเกษม — กรรมการ / ประธานเจ้าหน้าที่บริหาร / ประธานคณะกรรมการบริหาร"
+    },
+    "ir_contact": {
+     "method": "exchange-filing",
+     "source_url": "https://market.sec.or.th/public/ipos/IPOSGetFile.aspx?TransID=824702&TransFileSeq=15",
+     "quote": "หัวหน้างานนักลงทุนสัมพันธ์ | ชื่อ | นางสาวธีรดา พูลเกษม | ที่อยู่ | 289 ถนนรามบุตรี แขวงตลาดยอด เขตพระนคร กรุงเทพมหานคร 10200 | อีเมล | IR@rbt.co.th |"
+    }
+   },
    "schema_version": "6"
   },
   {
@@ -834,7 +845,7 @@
    "source_url": "https://www.sgx.com/regco/profile/drx-corp/2026-12-30",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -894,7 +905,7 @@
    "source_url": "https://www.sgx.com/regco/profile/jin-choon-holding-limited/2026-12-30",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -954,7 +965,7 @@
    "source_url": "https://www.sgx.com/regco/profile/atw-financial-group-limited/2026-12-23",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -1014,7 +1025,7 @@
    "source_url": "https://www.sgx.com/regco/profile/gofund-group-ltd/2026-12-23",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -1074,7 +1085,7 @@
    "source_url": "https://www.sgx.com/regco/profile/gebe-limited/2026-12-23",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -1134,7 +1145,7 @@
    "source_url": "https://www.sgx.com/regco/profile/bloomfoss-holdings-limited/2026-12-22",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -1194,7 +1205,7 @@
    "source_url": "https://www.sgx.com/regco/profile/tafa-holding-limited/2026-11-17",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -1254,7 +1265,7 @@
    "source_url": "https://www.sgx.com/regco/profile/metasurface-technologies-holdings-limited/2026-09-28",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -1314,7 +1325,7 @@
    "source_url": "https://www.sgx.com/regco/profile/kin-global-limited/2026-03-30",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {
     "company_url": {
@@ -1380,7 +1391,7 @@
    "source_url": "https://www.sgx.com/regco/profile/assembly-place-holdings-ltd/2025-12-30",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {
     "company_url": {
@@ -1481,7 +1492,7 @@
    "source_url": "https://www.sgx.com/regco/profile/toku-ltd/2025-12-10",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:49:39.428453+00:00",
+   "fetched_at": "2027-01-01T06:52:47.766182+00:00",
    "data_warnings": [],
    "field_sources": {
     "company_url": {
@@ -5607,7 +5618,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -5671,7 +5682,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -5735,7 +5746,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -5801,7 +5812,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -5865,7 +5876,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -5929,7 +5940,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -5993,7 +6004,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6057,7 +6068,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6123,7 +6134,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6187,7 +6198,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -6245,7 +6256,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6309,7 +6320,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6373,7 +6384,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6451,7 +6462,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6531,7 +6542,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6611,7 +6622,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6696,7 +6707,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -6756,7 +6767,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6839,7 +6850,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6917,7 +6928,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -6995,7 +7006,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7073,7 +7084,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7151,7 +7162,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7215,7 +7226,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7293,7 +7304,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7373,7 +7384,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7451,7 +7462,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {},
    "schema_version": "6"
@@ -7509,7 +7520,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7587,7 +7598,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7665,7 +7676,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7748,7 +7759,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7817,7 +7828,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7895,7 +7906,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -7973,7 +7984,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -8056,7 +8067,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -8120,7 +8131,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -8184,7 +8195,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -8248,7 +8259,7 @@
    "source_url": "https://www.twse.com.tw/en/listed/listed/apply-listing.html",
    "source_type": "EXCHANGE_API",
    "source_as_of": null,
-   "fetched_at": "2026-12-31T19:50:13.865617+00:00",
+   "fetched_at": "2027-01-01T06:53:23.032007+00:00",
    "data_warnings": [],
    "field_sources": {
     "ceo_name": {
@@ -8548,36 +8559,136 @@
   }
  ],
  "translations": {
-  "蕭豐格": {
-   "en": "Feng-Ko Hsiao",
-   "kind": "name"
+  "總經理 (President): 王定中": {
+   "en": "President: Ting-Chung Wang",
+   "kind": "text"
   },
-  "柯景懷": {
-   "en": "Ching-Huai Ko",
+  "李世仁": {
+   "en": "Shih-Jen Li",
    "kind": "name"
   },
   "總經理 (President): 陳宇涵": {
    "en": "President: Yu-Han Chen",
    "kind": "text"
   },
-  "發言人 (Spokesperson): 莊忠學; 職稱 (Title): 財務長": {
-   "en": "Spokesperson: Chung-Hsueh Chuang; Title: Chief Financial Officer",
+  "總經理 (President): 顧大成": {
+   "en": "President: Ta-Cheng Ku",
+   "kind": "text"
+  },
+  "謝富來": {
+   "en": "Fu-Lai Hsieh",
+   "kind": "name"
+  },
+  "Main business: 居家裝修相關商品及服務之銷售": {
+   "en": "Main business: Sale of home improvement products and services",
+   "kind": "text"
+  },
+  "Main business: 國防航太控制、通訊模組、半導體晶片設計驗證平台(EDA)、金融科技及其他產品服務": {
+   "en": "Main business: Defence and aerospace control, communication modules, semiconductor chip design verification platform (EDA), fintech and other products and services",
+   "kind": "text"
+  },
+  "總經理 (President): 柯景懷": {
+   "en": "President: Ching-Huai Ko",
+   "kind": "text"
+  },
+  "Main business: 新劑型藥物(505b(2)NDA)開發、透皮及透黏膜藥物傳輸平台技術": {
+   "en": "Main business: Development of new-formulation drugs (505(b)(2) NDA); transdermal and transmucosal drug delivery platform technology",
    "kind": "text"
   },
   "王秀華": {
    "en": "Hsiu-Hua Wang",
    "kind": "name"
   },
-  "總經理 (President): 陳建利": {
-   "en": "President: Chien-Li Chen",
+  "王俊智": {
+   "en": "Chun-Chih Wang",
+   "kind": "name"
+  },
+  "李黛苹": {
+   "en": "Tai-Ping Li",
+   "kind": "name"
+  },
+  "Main business: 電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣": {
+   "en": "Main business: Poultry slaughtering and fresh meat trading; meat processing and processed meat trading; merchandise trading",
+   "kind": "text"
+  },
+  "發言人 (Spokesperson): 許志宏; 職稱 (Title): 財務長": {
+   "en": "Spokesperson: Chih-Hung Hsu; Title: Chief Financial Officer",
+   "kind": "text"
+  },
+  "總經理 (President): 康潤生": {
+   "en": "President: Jun-Sheng Kang",
+   "kind": "text"
+  },
+  "Main business: 依客戶之產品設計及功能需求，提供高性能複合材料解決方案": {
+   "en": "Main business: High-performance composite material solutions to customers' product design and functional requirements",
+   "kind": "text"
+  },
+  "發言人 (Spokesperson): 王俊智; 職稱 (Title): 財務長": {
+   "en": "Spokesperson: Chun-Chih Wang; Title: Chief Financial Officer",
+   "kind": "text"
+  },
+  "Main business: 免疫療法醫藥研發": {
+   "en": "Main business: Immunotherapy drug R&D",
+   "kind": "text"
+  },
+  "Main business: 高科技電子產業製程精密設備製造及銷售。、自行車及自動化專用機械製造及銷售。、液壓管件、模具製造及銷售。": {
+   "en": "Main business: Manufacture and sale of precision process equipment for the high-tech electronics industry; manufacture and sale of bicycles and dedicated automation machinery; manufacture and sale of hydraulic fittings and moulds",
+   "kind": "text"
+  },
+  "莊士杰": {
+   "en": "Shih-Chieh Chuang",
+   "kind": "name"
+  },
+  "Main business: 再生醫療製劑研發、外泌體代工服務(Exosome Foundry)": {
+   "en": "Main business: Regenerative medicine product R&D; exosome contract manufacturing (Exosome Foundry)",
+   "kind": "text"
+  },
+  "發言人 (Spokesperson): 莊忠學; 職稱 (Title): 財務長": {
+   "en": "Spokesperson: Chung-Hsueh Chuang; Title: Chief Financial Officer",
+   "kind": "text"
+  },
+  "發言人 (Spokesperson): 莊姿櫻; 職稱 (Title): 財務長": {
+   "en": "Spokesperson: Tzu-Ying Chuang; Title: Chief Financial Officer",
+   "kind": "text"
+  },
+  "張書維": {
+   "en": "Shu-Wei Chang",
+   "kind": "name"
+  },
+  "總經理 (President): 蕭豐格": {
+   "en": "President: Feng-Ko Hsiao",
+   "kind": "text"
+  },
+  "柯景懷": {
+   "en": "Ching-Huai Ko",
+   "kind": "name"
+  },
+  "王定中": {
+   "en": "Ting-Chung Wang",
+   "kind": "name"
+  },
+  "黃棨杉": {
+   "en": "Chi-Shan Huang",
+   "kind": "name"
+  },
+  "總經理 (President): 劉登榮": {
+   "en": "President: Teng-Jung Liu",
+   "kind": "text"
+  },
+  "張栢青": {
+   "en": "Pai-Ching Chang",
+   "kind": "name"
+  },
+  "康潤生": {
+   "en": "Jun-Sheng Kang",
+   "kind": "name"
+  },
+  "總經理 (President): 曾瑛俊": {
+   "en": "President: Ying-Chun Tseng",
    "kind": "text"
   },
   "Main business: 工業電腦主機板、嵌入式工業電腦系統、工業級強固邊緣AIoT系統平台": {
    "en": "Main business: Industrial computer motherboards, embedded industrial computer systems, industrial-grade rugged edge AIoT system platforms",
-   "kind": "text"
-  },
-  "總經理 (President): 顧大成": {
-   "en": "President: Ta-Cheng Ku",
    "kind": "text"
   },
   "總經理 (President): 張憲銘": {
@@ -8588,113 +8699,129 @@
    "en": "Main business: Broadband services",
    "kind": "text"
   },
-  "王俊智": {
-   "en": "Chun-Chih Wang",
-   "kind": "name"
-  },
-  "Main business: 餐館業": {
-   "en": "Main business: Restaurants",
-   "kind": "text"
-  },
-  "Main business: 微污染解決方案服務、化學濾網研發、再生及銷售": {
-   "en": "Main business: Micro-contamination solution services; chemical filter R&D, regeneration and sales",
-   "kind": "text"
-  },
-  "總經理 (President): 王定中": {
-   "en": "President: Ting-Chung Wang",
-   "kind": "text"
-  },
   "Main business: 經營各式電腦、電子及通訊產品有關之電子連接器之銷售": {
    "en": "Main business: Sale of electronic connectors for computer, electronic and communications products",
    "kind": "text"
+  },
+  "劉登榮": {
+   "en": "Teng-Jung Liu",
+   "kind": "name"
   },
   "總經理 (President): 李黛苹": {
    "en": "President: Tai-Ping Li",
    "kind": "text"
   },
-  "發言人 (Spokesperson): 王俊智; 職稱 (Title): 財務長": {
-   "en": "Spokesperson: Chun-Chih Wang; Title: Chief Financial Officer",
+  "總經理 (President): 張再發": {
+   "en": "President: Tsai-Fa Chang",
    "kind": "text"
   },
-  "Main business: 國防航太控制、通訊模組、半導體晶片設計驗證平台(EDA)、金融科技及其他產品服務": {
-   "en": "Main business: Defence and aerospace control, communication modules, semiconductor chip design verification platform (EDA), fintech and other products and services",
+  "Main business: 運動活動服務 （體育賽事舉辦、運動品牌行銷、運動經紀)、運動場館運營及運動教育課程、自有IP運動相關及廣告業務": {
+   "en": "Main business: Sports event services (sports event organisation, sports brand marketing, sports agency), sports venue operation and sports education courses, proprietary-IP sports and advertising business",
    "kind": "text"
   },
-  "總經理 (President): 劉登榮": {
-   "en": "President: Teng-Jung Liu",
+  "蕭豐格": {
+   "en": "Feng-Ko Hsiao",
+   "kind": "name"
+  },
+  "總經理 (President): 張栢青": {
+   "en": "President: Pai-Ching Chang",
    "kind": "text"
+  },
+  "總經理 (President): 謝富來": {
+   "en": "President: Fu-Lai Hsieh",
+   "kind": "text"
+  },
+  "總經理 (President): 李世仁": {
+   "en": "President: Shih-Jen Li",
+   "kind": "text"
+  },
+  "張再發": {
+   "en": "Tsai-Fa Chang",
+   "kind": "name"
+  },
+  "Main business: 工業級快閃記憶體模組、工業級快閃記憶體控制器與方案": {
+   "en": "Main business: Industrial-grade flash memory modules; industrial-grade flash memory controllers and solutions",
+   "kind": "text"
+  },
+  "Main business: 寵物潔牙骨及機能軟點心之研發、製造及銷售": {
+   "en": "Main business: R&D, manufacture and sale of pet dental chews and functional soft treats",
+   "kind": "text"
+  },
+  "顧大成": {
+   "en": "Ta-Cheng Ku",
+   "kind": "name"
+  },
+  "莊忠學": {
+   "en": "Chung-Hsueh Chuang",
+   "kind": "name"
   },
   "發言人 (Spokesperson): 王秀華; 職稱 (Title): 財務副總": {
    "en": "Spokesperson: Hsiu-Hua Wang; Title: Vice President, Finance",
    "kind": "text"
   },
-  "總經理 (President): 黃棨杉": {
-   "en": "President: Chi-Shan Huang",
+  "徐瑞瑛": {
+   "en": "Jui-Ying Hsu",
+   "kind": "name"
+  },
+  "總經理 (President): 蔡建忠": {
+   "en": "President: Chien-Chung Tsai",
    "kind": "text"
   },
   "陳南超": {
    "en": "Nan-Chao Chen",
    "kind": "name"
   },
-  "張再發": {
-   "en": "Tsai-Fa Chang",
-   "kind": "name"
-  },
-  "Main business: 特殊胺類固化劑、特殊異氰酸酯固化劑、功能性塗料及其他": {
-   "en": "Main business: Specialty amine curing agents, specialty isocyanate curing agents, functional coatings and others",
+  "總經理 (President): 林傳生": {
+   "en": "President: Chuan-Sheng Lin",
    "kind": "text"
-  },
-  "李黛苹": {
-   "en": "Tai-Ping Li",
-   "kind": "name"
   },
   "Main business: 電子化學特殊氣體": {
    "en": "Main business: Electronic specialty chemical gases",
    "kind": "text"
   },
-  "總經理 (President): 蔡建忠": {
-   "en": "President: Chien-Chung Tsai",
-   "kind": "text"
-  },
-  "總經理 (President): 陳南超": {
-   "en": "President: Nan-Chao Chen",
-   "kind": "text"
-  },
-  "Main business: 再生醫療製劑研發、外泌體代工服務(Exosome Foundry)": {
-   "en": "Main business: Regenerative medicine product R&D; exosome contract manufacturing (Exosome Foundry)",
-   "kind": "text"
-  },
-  "總經理 (President): 康潤生": {
-   "en": "President: Jun-Sheng Kang",
-   "kind": "text"
-  },
-  "總經理 (President): 蕭豐格": {
-   "en": "President: Feng-Ko Hsiao",
-   "kind": "text"
-  },
-  "Main business: 免疫療法醫藥研發": {
-   "en": "Main business: Immunotherapy drug R&D",
-   "kind": "text"
-  },
-  "許志宏": {
-   "en": "Chih-Hung Hsu",
+  "陳建利": {
+   "en": "Chien-Li Chen",
    "kind": "name"
   },
-  "總經理 (President): 曾瑛俊": {
-   "en": "President: Ying-Chun Tseng",
-   "kind": "text"
-  },
-  "總經理 (President): 張栢青": {
-   "en": "President: Pai-Ching Chang",
+  "總經理 (President): 陳泓愷; 訴訟及非訟代理人 (legal representative): 陳泓愷, CHEN, HUNG-KAI": {
+   "en": "President: Hung-Kai Chen; legal representative: Hung-Kai Chen, CHEN, HUNG-KAI",
    "kind": "text"
   },
   "張憲銘": {
    "en": "Hsien-Ming Chang",
    "kind": "name"
   },
-  "劉登榮": {
-   "en": "Teng-Jung Liu",
+  "總經理 (President): 徐瑞瑛": {
+   "en": "President: Jui-Ying Hsu",
+   "kind": "text"
+  },
+  "Main business: 特殊胺類固化劑、特殊異氰酸酯固化劑、功能性塗料及其他": {
+   "en": "Main business: Specialty amine curing agents, specialty isocyanate curing agents, functional coatings and others",
+   "kind": "text"
+  },
+  "總經理 (President): 陳南超": {
+   "en": "President: Nan-Chao Chen",
+   "kind": "text"
+  },
+  "總經理 (President): 陳建利": {
+   "en": "President: Chien-Li Chen",
+   "kind": "text"
+  },
+  "蔡建忠": {
+   "en": "Chien-Chung Tsai",
    "kind": "name"
+  },
+  "曾瑛俊": {
+   "en": "Ying-Chun Tseng",
+   "kind": "name"
+  },
+  "總經理 (President): 陳毅航": {
+   "en": "President: Yi-Hang Chen",
+   "kind": "text"
+  },
+  "總經理 (President): 黃棨杉": {
+   "en": "President: Chi-Shan Huang",
+   "kind": "text"
   },
   "林傳生": {
    "en": "Chuan-Sheng Lin",
@@ -8704,156 +8831,40 @@
    "en": "Industry: Semiconductors",
    "kind": "text"
   },
-  "顧大成": {
-   "en": "Ta-Cheng Ku",
+  "許志宏": {
+   "en": "Chih-Hung Hsu",
    "kind": "name"
   },
   "總經理 (President): 莊士杰": {
    "en": "General Manager (President): Shih-Chieh Chuang",
    "kind": "text"
   },
-  "Main business: 運動活動服務 （體育賽事舉辦、運動品牌行銷、運動經紀)、運動場館運營及運動教育課程、自有IP運動相關及廣告業務": {
-   "en": "Main business: Sports event services (sports event organisation, sports brand marketing, sports agency), sports venue operation and sports education courses, proprietary-IP sports and advertising business",
-   "kind": "text"
-  },
-  "Main business: 新劑型藥物(505b(2)NDA)開發、透皮及透黏膜藥物傳輸平台技術": {
-   "en": "Main business: Development of new-formulation drugs (505(b)(2) NDA); transdermal and transmucosal drug delivery platform technology",
-   "kind": "text"
-  },
-  "Main business: 高科技電子產業製程精密設備製造及銷售。、自行車及自動化專用機械製造及銷售。、液壓管件、模具製造及銷售。": {
-   "en": "Main business: Manufacture and sale of precision process equipment for the high-tech electronics industry; manufacture and sale of bicycles and dedicated automation machinery; manufacture and sale of hydraulic fittings and moulds",
-   "kind": "text"
-  },
-  "總經理 (President): 謝富來": {
-   "en": "President: Fu-Lai Hsieh",
-   "kind": "text"
-  },
-  "發言人 (Spokesperson): 許志宏; 職稱 (Title): 財務長": {
-   "en": "Spokesperson: Chih-Hung Hsu; Title: Chief Financial Officer",
-   "kind": "text"
-  },
-  "Main business: 工業級快閃記憶體模組、工業級快閃記憶體控制器與方案": {
-   "en": "Main business: Industrial-grade flash memory modules; industrial-grade flash memory controllers and solutions",
-   "kind": "text"
-  },
-  "莊士杰": {
-   "en": "Shih-Chieh Chuang",
+  "莊姿櫻": {
+   "en": "Tzu-Ying Chuang",
    "kind": "name"
   },
-  "Main business: 居家裝修相關商品及服務之銷售": {
-   "en": "Main business: Sale of home improvement products and services",
+  "Main business: 餐館業": {
+   "en": "Main business: Restaurants",
    "kind": "text"
-  },
-  "Main business: 依客戶之產品設計及功能需求，提供高性能複合材料解決方案": {
-   "en": "Main business: High-performance composite material solutions to customers' product design and functional requirements",
-   "kind": "text"
-  },
-  "蔡建忠": {
-   "en": "Chien-Chung Tsai",
-   "kind": "name"
-  },
-  "陳宇涵": {
-   "en": "Yu-Han Chen",
-   "kind": "name"
   },
   "總經理 (President): 張書維": {
    "en": "President: Shu-Wei Chang",
    "kind": "text"
   },
-  "李世仁": {
-   "en": "Shih-Jen Li",
-   "kind": "name"
-  },
-  "總經理 (President): 陳毅航": {
-   "en": "President: Yi-Hang Chen",
-   "kind": "text"
-  },
-  "Main business: 電宰家禽及生鮮肉品買賣、肉品加工及加工肉品買賣、商品買賣": {
-   "en": "Main business: Poultry slaughtering and fresh meat trading; meat processing and processed meat trading; merchandise trading",
-   "kind": "text"
-  },
-  "張書維": {
-   "en": "Shu-Wei Chang",
-   "kind": "name"
-  },
-  "康潤生": {
-   "en": "Jun-Sheng Kang",
-   "kind": "name"
-  },
-  "曾瑛俊": {
-   "en": "Ying-Chun Tseng",
-   "kind": "name"
-  },
-  "Main business: 寵物潔牙骨及機能軟點心之研發、製造及銷售": {
-   "en": "Main business: R&D, manufacture and sale of pet dental chews and functional soft treats",
-   "kind": "text"
-  },
-  "莊忠學": {
-   "en": "Chung-Hsueh Chuang",
-   "kind": "name"
-  },
-  "發言人 (Spokesperson): 莊姿櫻; 職稱 (Title): 財務長": {
-   "en": "Spokesperson: Tzu-Ying Chuang; Title: Chief Financial Officer",
-   "kind": "text"
-  },
-  "莊姿櫻": {
-   "en": "Tzu-Ying Chuang",
-   "kind": "name"
-  },
-  "總經理 (President): 陳泓愷; 訴訟及非訟代理人 (legal representative): 陳泓愷, CHEN, HUNG-KAI": {
-   "en": "President: Hung-Kai Chen; legal representative: Hung-Kai Chen, CHEN, HUNG-KAI",
-   "kind": "text"
-  },
-  "謝富來": {
-   "en": "Fu-Lai Hsieh",
-   "kind": "name"
-  },
-  "徐瑞瑛": {
-   "en": "Jui-Ying Hsu",
-   "kind": "name"
-  },
-  "總經理 (President): 林傳生": {
-   "en": "President: Chuan-Sheng Lin",
-   "kind": "text"
-  },
-  "陳建利": {
-   "en": "Chien-Li Chen",
+  "陳宇涵": {
+   "en": "Yu-Han Chen",
    "kind": "name"
   },
   "Main business: 幹細胞新藥研發": {
    "en": "Main business: Stem-cell new drug R&D",
    "kind": "text"
   },
-  "王定中": {
-   "en": "Ting-Chung Wang",
-   "kind": "name"
-  },
-  "總經理 (President): 李世仁": {
-   "en": "President: Shih-Jen Li",
-   "kind": "text"
-  },
-  "總經理 (President): 張再發": {
-   "en": "President: Tsai-Fa Chang",
-   "kind": "text"
-  },
-  "總經理 (President): 柯景懷": {
-   "en": "President: Ching-Huai Ko",
-   "kind": "text"
-  },
-  "黃棨杉": {
-   "en": "Chi-Shan Huang",
-   "kind": "name"
-  },
-  "張栢青": {
-   "en": "Pai-Ching Chang",
-   "kind": "name"
-  },
   "陳毅航": {
    "en": "Yi-Hang Chen",
    "kind": "name"
   },
-  "總經理 (President): 徐瑞瑛": {
-   "en": "President: Jui-Ying Hsu",
+  "Main business: 微污染解決方案服務、化學濾網研發、再生及銷售": {
+   "en": "Main business: Micro-contamination solution services; chemical filter R&D, regeneration and sales",
    "kind": "text"
   }
  }
